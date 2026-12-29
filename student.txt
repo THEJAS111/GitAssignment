@@ -2,3 +2,4 @@ iName: Thejas
 USN: Your USN
 Branch: CSE
 Semester: 7
+College:NMAMIT Nitte
